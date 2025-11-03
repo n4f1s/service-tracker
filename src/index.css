@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+
+    /* Brand purple #640ED0 */
+    --brand: 267 85% 44%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 267 85% 95%;
+    --brand-hover: 267 85% 38%;
+
+    --primary: 267 85% 44%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 10% 15%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 5% 45%;
+
+    --accent: 240 5% 96%;
+    --accent-foreground: 240 10% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 267 85% 44%;
+
+    /* Status colors */
+    --status-pending: 38 92% 50%;
+    --status-pending-bg: 38 92% 95%;
+    --status-progress: 217 91% 60%;
+    --status-progress-bg: 217 91% 95%;
+    --status-hold: 240 5% 65%;
+    --status-hold-bg: 240 5% 96%;
+    --status-completed: 142 71% 45%;
+    --status-completed-bg: 142 71% 95%;
+    --status-approved: 142 71% 45%;
+    --status-approved-bg: 142 71% 95%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(267 85% 44%) 0%, hsl(267 85% 60%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(240 5% 98%) 100%);
+  }
+
+  .dark {
+    --background: 240 10% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --brand: 267 85% 55%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 267 85% 15%;
+    --brand-hover: 267 85% 60%;
+
+    --primary: 267 85% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 240 5% 15%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 5% 20%;
+    --input: 240 5% 20%;
+    --ring: 267 85% 55%;
+
+    --status-pending: 38 92% 60%;
+    --status-pending-bg: 38 92% 15%;
+    --status-progress: 217 91% 70%;
+    --status-progress-bg: 217 91% 15%;
+    --status-hold: 240 5% 50%;
+    --status-hold-bg: 240 5% 15%;
+    --status-completed: 142 71% 55%;
+    --status-completed-bg: 142 71% 15%;
+    --status-approved: 142 71% 55%;
+    --status-approved-bg: 142 71% 15%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(267 85% 55%) 0%, hsl(267 85% 70%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(240 10% 10%) 0%, hsl(240 10% 12%) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
